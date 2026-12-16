@@ -28,6 +28,9 @@ jobs:
           - dir: 26.3
             java: "25"
             artifact: diamondrails-26.3-jars
+          - dir: 26.4
+            java: "25"
+            artifact: diamondrails-26.4-jars
 
     steps:
       - name: Checkout
